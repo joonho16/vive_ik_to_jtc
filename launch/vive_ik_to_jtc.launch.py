@@ -29,7 +29,7 @@ def generate_launch_description():
                 ]},
 
                 # 안정화 파라미터
-                {'max_rate_hz': 15.0},
+                {'max_rate_hz': 60.0},
                 {'min_pos_step': 0.0},
                 {'min_yaw_step': 0.0},
                 {'pos_alpha': 0.7},
