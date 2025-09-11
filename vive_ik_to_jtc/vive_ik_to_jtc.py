@@ -260,7 +260,7 @@ class ViveIKToJTC(Node):
         if self.force_base_link_frame or not pose_msg.header.frame_id:
             pose_msg.header.frame_id = self.base_frame
 
-        # --- 입력 포즈 (현재는 Vive->ROS 매핑을 외부에서 처리한다고 가정: x,y,z 그대로) ---
+        # --- 입력 포즈 ---
         px, py, pz = pose_msg.pose.position.x, pose_msg.pose.position.y, pose_msg.pose.position.z
 
         # 현재 입력 쿼터니언
